@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useSearchParams } from "next/navigation";
 import { supabase } from "./lib/supabase";
 import { buildPublicId } from "./lib/publicId";
 
@@ -39,19 +38,19 @@ export default function Home() {
   // Supersedes public_id string (manual entry + receipt text)
   const [supersedes, setSupersedes] = useState("");
 
-  const searchParams = useSearchParams();
 
-    useEffect(() => {
-    const s = searchParams.get("supersedes");
-    const n = searchParams.get("name");
-    const t = searchParams.get("title");
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
 
-    // Only set if user hasn't already typed something
+    const s = params.get("supersedes");
+    const n = params.get("name");
+    const t = params.get("title");
+
     if (s && !supersedes.trim()) setSupersedes(s);
     if (n && !name.trim()) setName(n);
     if (t && !title.trim()) setTitle(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [searchParams]);
+  }, []);
 
 
   const [isIndexed, setIsIndexed] = useState(true);
