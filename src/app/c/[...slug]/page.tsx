@@ -112,24 +112,32 @@ export default async function ConsentPage({ params }: Props) {
     iconsent
   </a>
 
-  <div className="flex items-center gap-3">
-    {/* New: Start a new version button */}
-    <a
-      href={`/?supersedes=${encodeURIComponent(row.public_id)}&name=${encodeURIComponent(
-        row.name
-      )}${row.title ? `&title=${encodeURIComponent(row.title)}` : ""}`}
-      className="rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2 text-xs text-zinc-200 hover:bg-zinc-900"
-    >
-      New version
-    </a>
+ <div className="flex items-center gap-3">
+  <a
+    href={`/?supersedes=${encodeURIComponent(row.public_id)}&name=${encodeURIComponent(
+      row.name
+    )}${row.title ? `&title=${encodeURIComponent(row.title)}` : ""}`}
+    className="rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2 text-xs text-zinc-200 hover:bg-zinc-900"
+  >
+    New version
+  </a>
 
-    <a
-      href="/search"
-      className="text-sm text-zinc-300 hover:text-white underline-offset-4 hover:underline"
-    >
-      Search
-    </a>
-  </div>
+  <a
+    href="/search"
+    className="text-sm text-zinc-300 hover:text-white underline-offset-4 hover:underline"
+  >
+    Search
+  </a>
+
+  <a
+    href="https://buymeacoffee.com/JohnFiorello"
+    target="_blank"
+    rel="noreferrer"
+    className="rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2 text-xs text-zinc-200 hover:bg-zinc-900"
+  >
+    Buy me a coffee ☕
+  </a>
+</div>
 </div>
 
       </header>

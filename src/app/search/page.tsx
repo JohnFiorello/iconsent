@@ -60,14 +60,26 @@ export default function SearchPage() {
     <main className="min-h-screen bg-zinc-950 text-zinc-100">
       <header className="sticky top-0 z-10 border-b border-zinc-800 bg-zinc-950/80 backdrop-blur">
         <div className="mx-auto flex max-w-3xl items-center justify-between px-4 py-3">
-          <div className="font-semibold tracking-tight">iconsent</div>
-          <a
-            href="/"
-            className="text-sm text-zinc-300 hover:text-white underline underline-offset-4"
-          >
-            Home
-          </a>
-        </div>
+  <div className="font-semibold tracking-tight">iconsent</div>
+
+  <div className="flex items-center gap-3">
+    <a
+      href="/"
+      className="text-sm text-zinc-300 hover:text-white underline underline-offset-4"
+    >
+      Home
+    </a>
+
+    <a
+      href="https://buymeacoffee.com/JohnFiorello"
+      target="_blank"
+      rel="noreferrer"
+      className="rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2 text-xs text-zinc-200 hover:bg-zinc-900"
+    >
+      Buy me a coffee ☕
+    </a>
+  </div>
+</div>
       </header>
 
       <div className="mx-auto max-w-3xl px-4 py-10">
